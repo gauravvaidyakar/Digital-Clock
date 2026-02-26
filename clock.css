@@ -1,0 +1,149 @@
+*{
+    padding: 0;
+    margin: 0;
+    background-color: rgb(96, 102, 102);
+}
+
+#digi{
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    border: 2px solid rgb(100, 102, 96);
+    border-radius: 50px 0px 50px 0px;
+    margin: auto;
+    text-align: center;
+    width: 400px;
+    font-size: 50px;
+    margin-top: 80px;
+    color: white;
+    font-style: italic;
+}
+
+#clock{
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    background-color: black;
+    border: 2px solid yellow;
+    border-radius: 15px;
+    height: 100px;
+    width: 500px;
+    margin: auto;
+    margin-top: 80px;
+    display: flex;
+
+}
+
+.time-box{
+   /* border: 2px solid yellow; */
+   border-radius: 10px;
+   background-color: black;
+   color: yellow;
+   height: 50px;
+   width: 80px;
+   margin-top: 6px;
+   margin-left: 40px;
+   text-align: center;
+}
+
+
+.time-box>span{
+    background-color: black;
+    font-size: 50px;
+    font-style: italic;
+}
+
+.time-box>p{
+    color: white;
+    background-color: black;
+    font-size: 18px;
+     font-style: italic;
+}
+
+#divider{
+    width: 2px;
+    height: 70px;
+    background: linear-gradient(180deg,#0000,#ffd700,#0000);
+    margin-left: 30px;
+    margin-top: 15px;
+}
+
+.ampm{
+   border: 2px solid yellow;
+   background-color: black;
+   color: yellow;
+   border-radius: 10px;
+   height: 20px;
+   width: 40px;
+   margin-top: 37px;
+   margin-left: 10px;
+   text-align: center;
+}
+
+/* mobile screen */
+
+@media all and (min-width:320px) and (max-width:480px){
+    #digi{
+        margin: auto;
+        width: 300px;
+        font-size: 30px;
+        margin-top: 300px;
+    }
+
+    #clock{
+        width: 300px;
+        margin-top: 80px;
+
+    }
+
+    .time-box{
+        width:20px;
+        margin-top: 30px;
+    }
+
+    .time-box>span{
+    background-color: black;
+    font-size: 15px;
+    font-style: italic;
+    
+}
+
+.time-box>p{
+    font-size: 8px;
+}
+
+.ampm{
+   font-size: 9px;
+   height: 11px;
+   width: 25px;
+}
+
+#divider{
+    width: 2px;
+    height: 40px;
+    margin-top: 25px;
+}
+
+}
+
+/* tablet screen */
+
+@media all and (min-width:481px) and (max-width:768px){
+         #digi{
+        margin-top: 320px;
+    }
+
+    #clock{
+    margin-top: 50px;
+}
+
+    
+}
+
+/* laptop screen */
+
+@media all and (min-width:769px) and (max-width:1024px){
+    #digi{
+        margin-top: 320px;
+    }
+
+    #clock{
+    margin-top: 50px;
+}
+}
